@@ -20,11 +20,25 @@ class Experience:
         default_factory=datetime.now
     )
 
-# experience = Experience(
-#     visual=["window", "rain"],
-#     auditory=["rainfall"],
-#     colors=["blue", "gray"],
-#     temperature=18.0,
-#     sound_intensity=0.3,
-#     novelty=0.6
-# )
+    def get_concepts(self) -> list[str]:
+        concepts = []
+
+        for item in self.visual:
+            concepts.append(f"visual:{item}")
+
+        for item in self.auditory:
+            concepts.append(f"auditory:{item}")
+
+        for item in self.colors:
+            concepts.append(f"color:{item}")
+
+        return list (dict.fromkeys(concepts))
+
+    # experience = Experience(
+    #     visual=["window", "rain"],
+    #     auditory=["rainfall"],
+    #     colors=["blue", "gray"],
+    #     temperature=18.0,
+    #     sound_intensity=0.3,
+    #     novelty=0.6
+    # )

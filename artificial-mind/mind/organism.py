@@ -2,6 +2,7 @@ from dataclasses import asdict
 
 from mind.internal_state import InternalState
 from mind.memory import Memory, MemorySystem
+from mind.associations import AssociationSystem
 
 
 class Organism: 
@@ -9,6 +10,7 @@ class Organism:
     def __init__(self):
         self.state = InternalState()
         self.memory = MemorySystem()
+        self.associations = AssociationSystem()
         self.is_sleeping = False
 
     def experience(self, stimulus):
@@ -27,6 +29,15 @@ class Organism:
         )
 
         self.memory.store(memory)
+
+        concepts = stimulus.get_concepts()
+
+        learning_rate = 0.05 + 0.25 * salience
+
+        self.associations.learn(
+            concepts,
+            learning_rate
+        )
 
     def sleep(self):
         self.is_sleeping = True
