@@ -1,0 +1,286 @@
+{
+  "frames": [
+    {
+      "index": 0,
+      "concepts": {
+        "visual:apple": 1.0,
+        "visual:table": 1.0,
+        "color:red": 1.0,
+        "color:brown": 1.0
+      },
+      "source_memory_ids": [
+        "4daa8fc3-570f-4365-8d8f-0023059f90b4"
+      ],
+      "arousal": 0.2,
+      "coherence": 1.0,
+      "mutations": []
+    },
+    {
+      "index": 1,
+      "concepts": {
+        "visual:apple": 0.75,
+        "color:red": 0.75,
+        "color:brown": 0.75,
+        "visual:cloud": 0.75
+      },
+      "source_memory_ids": [
+        "4daa8fc3-570f-4365-8d8f-0023059f90b4"
+      ],
+      "arousal": 0.2,
+      "coherence": 0.6,
+      "mutations": [
+        "replaced:visual:table->visual:cloud"
+      ]
+    },
+    {
+      "index": 2,
+      "concepts": {
+        "visual:apple": 0.5625,
+        "color:red": 0.5625,
+        "color:brown": 0.5625,
+        "visual:cloud": 0.5625,
+        "visual:window": 0.22287252296180915,
+        "auditory:piano": 0.15850943016409963
+      },
+      "source_memory_ids": [
+        "4daa8fc3-570f-4365-8d8f-0023059f90b4"
+      ],
+      "arousal": 0.2,
+      "coherence": 0.6666666666666666,
+      "mutations": [
+        "associated:visual:window",
+        "associated:auditory:piano"
+      ]
+    },
+    {
+      "index": 3,
+      "concepts": {
+        "visual:apple": 0.421875,
+        "color:red": 0.421875,
+        "color:brown": 0.421875,
+        "visual:cloud": 0.421875,
+        "color:blue": 0.28060833108476074,
+        "auditory:waves": 0.28060833108476074,
+        "visual:window": 0.16715439222135686,
+        "auditory:piano": 0.11888207262307472
+      },
+      "source_memory_ids": [
+        "4daa8fc3-570f-4365-8d8f-0023059f90b4"
+      ],
+      "arousal": 0.2,
+      "coherence": 0.75,
+      "mutations": [
+        "associated:color:blue",
+        "associated:auditory:waves"
+      ]
+    },
+    {
+      "index": 4,
+      "concepts": {
+        "visual:apple": 0.31640625,
+        "color:red": 0.31640625,
+        "color:brown": 0.31640625,
+        "visual:cloud": 0.31640625,
+        "color:blue": 0.21045624831357057,
+        "auditory:waves": 0.21045624831357057,
+        "visual:ocean": 0.21045624831357057,
+        "visual:window": 0.12536579416601765
+      },
+      "source_memory_ids": [
+        "4daa8fc3-570f-4365-8d8f-0023059f90b4"
+      ],
+      "arousal": 0.2,
+      "coherence": 0.7777777777777778,
+      "mutations": [
+        "associated:visual:ocean",
+        "associated:color:gray",
+        "replaced:color:gray->color:green"
+      ]
+    },
+    {
+      "index": 5,
+      "concepts": {
+        "visual:apple": 0.2373046875,
+        "color:red": 0.2373046875,
+        "color:brown": 0.2373046875,
+        "visual:cloud": 0.2373046875,
+        "color:blue": 0.15784218623517793,
+        "auditory:waves": 0.15784218623517793,
+        "visual:ocean": 0.15784218623517793,
+        "visual:window": 0.12536579416601765
+      },
+      "source_memory_ids": [
+        "4daa8fc3-570f-4365-8d8f-0023059f90b4"
+      ],
+      "arousal": 0.2,
+      "coherence": 1.0,
+      "mutations": [
+        "associated:visual:window",
+        "associated:visual:rain"
+      ]
+    },
+    {
+      "index": 6,
+      "concepts": {
+        "visual:apple": 0.177978515625,
+        "color:red": 0.177978515625,
+        "color:brown": 0.177978515625,
+        "visual:cloud": 0.177978515625,
+        "color:blue": 0.11838163967638345,
+        "auditory:waves": 0.11838163967638345,
+        "visual:ocean": 0.11838163967638345,
+        "visual:table": 0.0792912443550753
+      },
+      "source_memory_ids": [
+        "4daa8fc3-570f-4365-8d8f-0023059f90b4"
+      ],
+      "arousal": 0.2,
+      "coherence": 0.7777777777777778,
+      "mutations": [
+        "associated:visual:table",
+        "associated:auditory:piano"
+      ]
+    },
+    {
+      "index": 7,
+      "concepts": {
+        "visual:apple": 0.13348388671875,
+        "color:red": 0.13348388671875,
+        "color:brown": 0.13348388671875,
+        "visual:cloud": 0.13348388671875,
+        "auditory:rainfall": 0.043290210954340526,
+        "visual:rain": 0.043290210954340526
+      },
+      "source_memory_ids": [
+        "4daa8fc3-570f-4365-8d8f-0023059f90b4"
+      ],
+      "arousal": 0.2,
+      "coherence": 0.4,
+      "mutations": [
+        "associated:auditory:rainfall",
+        "associated:visual:rain"
+      ]
+    },
+    {
+      "index": 8,
+      "concepts": {
+        "visual:apple": 0.1001129150390625,
+        "color:red": 0.1001129150390625,
+        "color:brown": 0.1001129150390625,
+        "visual:cloud": 0.1001129150390625,
+        "visual:ocean": 0.06658967231796568,
+        "visual:human": 0.044601324949729855
+      },
+      "source_memory_ids": [
+        "4daa8fc3-570f-4365-8d8f-0023059f90b4"
+      ],
+      "arousal": 0.2,
+      "coherence": 0.5,
+      "mutations": [
+        "associated:visual:ocean",
+        "associated:visual:table",
+        "replaced:visual:table->visual:human"
+      ]
+    },
+    {
+      "index": 9,
+      "concepts": {
+        "visual:cloud": 0.1001129150390625,
+        "visual:apple": 0.1001129150390625
+      },
+      "source_memory_ids": [
+        "4daa8fc3-570f-4365-8d8f-0023059f90b4"
+      ],
+      "arousal": 0.2,
+      "coherence": 0.3333333333333333,
+      "mutations": [
+        "associated:visual:cloud",
+        "associated:visual:apple"
+      ]
+    },
+    {
+      "index": 10,
+      "concepts": {
+        "color:red": 0.03345099371229739,
+        "auditory:chirping": 0.02115845481987829
+      },
+      "source_memory_ids": [
+        "4daa8fc3-570f-4365-8d8f-0023059f90b4"
+      ],
+      "arousal": 0.2,
+      "coherence": 0.0,
+      "mutations": [
+        "associated:color:red",
+        "associated:auditory:piano",
+        "replaced:auditory:piano->auditory:chirping"
+      ]
+    },
+    {
+      "index": 11,
+      "concepts": {
+        "color:red": 0.03345099371229739,
+        "visual:table": 0.011177069211335575
+      },
+      "source_memory_ids": [
+        "4daa8fc3-570f-4365-8d8f-0023059f90b4"
+      ],
+      "arousal": 0.2,
+      "coherence": 0.3333333333333333,
+      "mutations": [
+        "associated:visual:table",
+        "associated:color:red"
+      ]
+    },
+    {
+      "index": 12,
+      "concepts": {
+        "visual:apple": 0.011177069211335575,
+        "color:brown": 0.011177069211335575
+      },
+      "source_memory_ids": [
+        "4daa8fc3-570f-4365-8d8f-0023059f90b4"
+      ],
+      "arousal": 0.2,
+      "coherence": 0.0,
+      "mutations": [
+        "associated:visual:apple",
+        "associated:color:brown"
+      ]
+    },
+    {
+      "index": 13,
+      "concepts": {
+        "color:brown": 0.011177069211335575,
+        "visual:apple": 0.011177069211335575
+      },
+      "source_memory_ids": [
+        "4daa8fc3-570f-4365-8d8f-0023059f90b4"
+      ],
+      "arousal": 0.2,
+      "coherence": 1.0,
+      "mutations": [
+        "associated:color:brown",
+        "associated:visual:apple"
+      ]
+    },
+    {
+      "index": 14,
+      "concepts": {
+        "visual:apple": 0.011177069211335575,
+        "visual:table": 0.0037346237672174
+      },
+      "source_memory_ids": [
+        "4daa8fc3-570f-4365-8d8f-0023059f90b4"
+      ],
+      "arousal": 0.2,
+      "coherence": 0.3333333333333333,
+      "mutations": [
+        "associated:visual:apple",
+        "associated:visual:table"
+      ]
+    }
+  ],
+  "id": "f7c9ee66-a26f-4e23-80df-089f6cf152ba",
+  "timestamp": "2026-12-19 18:40:35.712340",
+  "source": "dream"
+}

@@ -1,0 +1,241 @@
+{
+  "frames": [
+    {
+      "index": 0,
+      "concepts": {
+        "visual:bird": 1.0,
+        "visual:tree": 1.0,
+        "auditory:chirping": 1.0,
+        "color:green": 1.0
+      },
+      "source_memory_ids": [
+        "0ef48743-5202-4a7c-82ef-dc69e8de4836"
+      ],
+      "arousal": 0.2,
+      "coherence": 1.0,
+      "mutations": []
+    },
+    {
+      "index": 1,
+      "concepts": {
+        "visual:bird": 0.75,
+        "visual:tree": 0.75,
+        "auditory:chirping": 0.75,
+        "color:green": 0.75
+      },
+      "source_memory_ids": [
+        "0ef48743-5202-4a7c-82ef-dc69e8de4836"
+      ],
+      "arousal": 0.2,
+      "coherence": 1.0,
+      "mutations": []
+    },
+    {
+      "index": 2,
+      "concepts": {
+        "visual:bird": 0.5625,
+        "visual:tree": 0.5625,
+        "auditory:chirping": 0.5625,
+        "color:green": 0.5625
+      },
+      "source_memory_ids": [
+        "0ef48743-5202-4a7c-82ef-dc69e8de4836"
+      ],
+      "arousal": 0.2,
+      "coherence": 1.0,
+      "mutations": []
+    },
+    {
+      "index": 3,
+      "concepts": {
+        "visual:bird": 0.421875,
+        "visual:tree": 0.421875,
+        "auditory:chirping": 0.421875,
+        "color:green": 0.421875
+      },
+      "source_memory_ids": [
+        "0ef48743-5202-4a7c-82ef-dc69e8de4836"
+      ],
+      "arousal": 0.2,
+      "coherence": 1.0,
+      "mutations": []
+    },
+    {
+      "index": 4,
+      "concepts": {
+        "visual:bird": 0.31640625,
+        "visual:tree": 0.31640625,
+        "auditory:chirping": 0.31640625,
+        "color:green": 0.31640625
+      },
+      "source_memory_ids": [
+        "0ef48743-5202-4a7c-82ef-dc69e8de4836"
+      ],
+      "arousal": 0.2,
+      "coherence": 1.0,
+      "mutations": []
+    },
+    {
+      "index": 5,
+      "concepts": {
+        "visual:bird": 0.2373046875,
+        "visual:tree": 0.2373046875,
+        "auditory:chirping": 0.2373046875,
+        "color:green": 0.2373046875
+      },
+      "source_memory_ids": [
+        "0ef48743-5202-4a7c-82ef-dc69e8de4836"
+      ],
+      "arousal": 0.2,
+      "coherence": 1.0,
+      "mutations": []
+    },
+    {
+      "index": 6,
+      "concepts": {
+        "visual:bird": 0.177978515625,
+        "visual:tree": 0.177978515625,
+        "auditory:chirping": 0.177978515625,
+        "color:green": 0.177978515625
+      },
+      "source_memory_ids": [
+        "0ef48743-5202-4a7c-82ef-dc69e8de4836"
+      ],
+      "arousal": 0.2,
+      "coherence": 1.0,
+      "mutations": []
+    },
+    {
+      "index": 7,
+      "concepts": {
+        "visual:bird": 0.13348388671875,
+        "visual:tree": 0.13348388671875,
+        "auditory:chirping": 0.13348388671875,
+        "color:green": 0.13348388671875
+      },
+      "source_memory_ids": [
+        "0ef48743-5202-4a7c-82ef-dc69e8de4836"
+      ],
+      "arousal": 0.2,
+      "coherence": 1.0,
+      "mutations": []
+    },
+    {
+      "index": 8,
+      "concepts": {
+        "visual:bird": 0.1001129150390625,
+        "visual:tree": 0.1001129150390625,
+        "auditory:chirping": 0.1001129150390625,
+        "color:green": 0.1001129150390625
+      },
+      "source_memory_ids": [
+        "0ef48743-5202-4a7c-82ef-dc69e8de4836"
+      ],
+      "arousal": 0.2,
+      "coherence": 1.0,
+      "mutations": []
+    },
+    {
+      "index": 9,
+      "concepts": {
+        "color:green": 0.1001129150390625,
+        "auditory:chirping": 0.1001129150390625
+      },
+      "source_memory_ids": [
+        "0ef48743-5202-4a7c-82ef-dc69e8de4836"
+      ],
+      "arousal": 0.2,
+      "coherence": 0.5,
+      "mutations": [
+        "associated:color:green",
+        "associated:auditory:chirping"
+      ]
+    },
+    {
+      "index": 10,
+      "concepts": {
+        "color:green": 0.1001129150390625,
+        "visual:tree": 0.0475806687329282
+      },
+      "source_memory_ids": [
+        "0ef48743-5202-4a7c-82ef-dc69e8de4836"
+      ],
+      "arousal": 0.2,
+      "coherence": 0.3333333333333333,
+      "mutations": [
+        "associated:color:green",
+        "associated:visual:tree"
+      ]
+    },
+    {
+      "index": 11,
+      "concepts": {
+        "color:green": 0.1001129150390625,
+        "auditory:chirping": 0.0475806687329282
+      },
+      "source_memory_ids": [
+        "0ef48743-5202-4a7c-82ef-dc69e8de4836"
+      ],
+      "arousal": 0.2,
+      "coherence": 0.3333333333333333,
+      "mutations": [
+        "associated:color:green",
+        "associated:auditory:chirping"
+      ]
+    },
+    {
+      "index": 12,
+      "concepts": {
+        "color:blue": 0.1001129150390625,
+        "visual:tree": 0.0475806687329282
+      },
+      "source_memory_ids": [
+        "0ef48743-5202-4a7c-82ef-dc69e8de4836"
+      ],
+      "arousal": 0.2,
+      "coherence": 0.0,
+      "mutations": [
+        "associated:color:green",
+        "associated:visual:tree",
+        "replaced:color:green->color:blue"
+      ]
+    },
+    {
+      "index": 13,
+      "concepts": {
+        "visual:ocean": 0.04994225423847427,
+        "color:blue": 0.04994225423847427
+      },
+      "source_memory_ids": [
+        "0ef48743-5202-4a7c-82ef-dc69e8de4836"
+      ],
+      "arousal": 0.2,
+      "coherence": 0.3333333333333333,
+      "mutations": [
+        "associated:color:white",
+        "associated:visual:ocean",
+        "replaced:color:white->color:blue"
+      ]
+    },
+    {
+      "index": 14,
+      "concepts": {
+        "visual:ocean": 0.04994225423847427,
+        "color:red": 0.04994225423847427
+      },
+      "source_memory_ids": [
+        "0ef48743-5202-4a7c-82ef-dc69e8de4836"
+      ],
+      "arousal": 0.2,
+      "coherence": 0.3333333333333333,
+      "mutations": [
+        "associated:color:blue",
+        "associated:visual:ocean",
+        "replaced:color:blue->color:red"
+      ]
+    }
+  ],
+  "id": "0fb57437-c3e1-42a9-9889-2a2aa69cc539",
+  "timestamp": "2026-12-19 18:40:53.681431",
+  "source": "dream"
+}

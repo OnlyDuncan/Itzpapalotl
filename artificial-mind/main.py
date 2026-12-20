@@ -1,91 +1,103 @@
+import json
 from mind.organism import Organism
 from mind.experience import Experience
+from dataclasses import asdict
+from pathlib import Path
 
 
 organism = Organism()
 
-for _ in range(10):
-    organism.experience(
-        Experience(
-            visual=["window", "rain"], 
-            auditory=["rainfall"],
-            colors=["blue", "gray"],
-            sound_intensity=0.2,
-            novelty=0.3
-        )
-    )
+experiences = [
+    Experience(
+        visual=["window", "rain"],
+        auditory=["rainfall"],
+        colors=["blue", "gray"],
+        novelty=0.4
+    ),
 
-organism.experience(
     Experience(
         visual=["window", "human"],
         auditory=["piano"],
         colors=["blue"],
-        sound_intensity=0.4,
         novelty=0.6
+    ),
+
+    Experience(
+        visual=["bird", "tree"],
+        auditory=["chirping"],
+        colors=["green"],
+        novelty=0.8
+    ),
+
+    Experience(
+        visual=["ocean", "cloud"],
+        auditory=["waves"],
+        colors=["blue", "white"],
+        novelty=0.9
+    ),
+
+    Experience(
+        visual=["apple", "table"],
+        auditory=[],
+        colors=["red", "brown"],
+        novelty=0.3
     )
+]
+
+# Simulate repeated experiences
+for _ in range(5):
+    for experience in experiences:
+        organism.experience(experience)
+
+organism.sleep()
+
+dream = organism.dream(
+    length=15,
+    temperature=1.2,
+    mutation_rate=0.3
 )
 
-neighbors = organism.associations.get_neighbors(
-    "visual:window"
-)
+if dream:
 
-sorted_neighbors = sorted(
-    neighbors.items(),
-    key=lambda item: item[1],
-    reverse=True
-)
+    for frame in dream.frames:
 
-for concept, strength in sorted_neighbors:
-    print(f"{concept}: {strength:.3f}")
+        print(f"\n--- Frame {frame.index} ---")
 
-activations = organism.associations.spread_activation(
-    seed="visual:rain",
-    iterations=3,
-    damping=0.8
-)
+        for concept, activation in (
+            frame.concepts.items()
+        ):
+            print(
+                f"{concept}: {activation:.3f}"
+            )
 
-for concept, activation in sorted(
-    activations.items(),
-    key=lambda item: item[1],
-    reverse=True
-):
-    print(f"{concept}: {activation:.3f}")
+        print(
+            f"Coherence: {frame.coherence:.3f}"
+        )
 
+        print(
+            f"Arousal: {frame.arousal:.3f}"
+        )
+
+        print("Mutations:", frame.mutations)
+
+organism.wake()
 
 
-# experiences = [
-#     Experience(
-#         visual=["window", "rain"],
-#         auditory=["rainfall"],
-#         colors=["blue", "gray"],
-#         sound_intensity=0.2,
-#         novelty=0.4
-#     ),
-#     Experience(
-#         visual=["bird", "tree"],
-#         auditory=["chirping"],
-#         colors=["green", "brown"],
-#         sound_intensity=0.4,
-#         novelty=0.8
-#     ),
-#     Experience(
-#         visual=["human", "door"],
-#         auditory=["slamming"],
-#         colors=["white", "red"],
-#         sound_intensity=0.9,
-#         novelty=0.9
-#     )
-# ]
+if dream:
 
-# for experience in experiences:
-#     organism.experience(experience)
+    Path("data/dreams").mkdir(
+        parents=True,
+        exist_ok=True
+    )
 
-# organism.sleep()
+    with open(
+        f"data/dreams/{dream.id}.json",
+        "w"
+    ) as file:
 
-# for memory in organism.memory.retrieve_all():
-#     print("Visual:", memory.experience.visual)
-#     print("Salience:", memory.salience)
-#     print("State:", memory.internal_state)
-#     print()
-
-# print("Organism is sleeping:", organism.is_sleeping)
+        json.dump(
+            asdict(dream),
+            file,
+            indent=2,
+            default=str
+        )
