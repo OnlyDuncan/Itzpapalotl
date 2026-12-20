@@ -1,103 +1,89 @@
 import json
-from mind.organism import Organism
-from mind.experience import Experience
-from dataclasses import asdict
 from pathlib import Path
+
+from mind.organism import Organism
+from simulation.environment import Environment
 
 
 organism = Organism()
 
-experiences = [
-    Experience(
-        visual=["window", "rain"],
-        auditory=["rainfall"],
-        colors=["blue", "gray"],
-        novelty=0.4
-    ),
+environment = Environment(seed=42)
 
-    Experience(
-        visual=["window", "human"],
-        auditory=["piano"],
-        colors=["blue"],
-        novelty=0.6
-    ),
+days = 7
+ticks_per_day = 96
 
-    Experience(
-        visual=["bird", "tree"],
-        auditory=["chirping"],
-        colors=["green"],
-        novelty=0.8
-    ),
+history = []
 
-    Experience(
-        visual=["ocean", "cloud"],
-        auditory=["waves"],
-        colors=["blue", "white"],
-        novelty=0.9
-    ),
+for _ in range(days * ticks_per_day):
 
-    Experience(
-        visual=["apple", "table"],
-        auditory=[],
-        colors=["red", "brown"],
-        novelty=0.3
+    stimulus = None
+
+    if not organism.is_sleeping:
+
+        stimulus = environment.sample()
+
+    stage = organism.tick(
+        hours=0.25,
+        stimulus=stimulus
     )
-]
 
-# Simulate repeated experiences
-for _ in range(5):
-    for experience in experiences:
-        organism.experience(experience)
+    history.append({
+        "elapsed_hours": (
+            organism.clock.elapsed_hours
+        ),
+        "hour": organism.clock.hour,
+        "day": organism.clock.day,
+        "stage": stage.name,
+        "energy": organism.state.energy,
+        "stress": organism.state.stress,
+        "sleep_pressure": (
+            organism.state.sleep_pressure
+        ),
+        "memory_count": len(
+            organism.memory.retrieve_all()
+        ),
+        "dream_count": len(
+            organism.dreams
+        )
+    })
 
-organism.sleep()
 
-dream = organism.dream(
-    length=15,
-    temperature=1.2,
-    mutation_rate=0.3
+for event in organism.events:
+
+    print(
+        f"Day {event['day']} "
+        f"{event['hour']:05.2f}: "
+        f"{event['from']} -> "
+        f"{event['to']}"
+    )
+
+
+print("\n--- Final statistics ---")
+
+print(
+    "Memories:",
+    len(organism.memory.retrieve_all())
 )
 
-if dream:
+print(
+    "Dreams:",
+    len(organism.dreams)
+)
 
-    for frame in dream.frames:
+print(
+    "Concepts:",
+    len(organism.associations.graph)
+)
 
-        print(f"\n--- Frame {frame.index} ---")
+Path("data").mkdir(exist_ok=True)
 
-        for concept, activation in (
-            frame.concepts.items()
-        ):
-            print(
-                f"{concept}: {activation:.3f}"
-            )
+with open(
+    "data/simulation_history.json",
+    "w"
+) as file:
 
-        print(
-            f"Coherence: {frame.coherence:.3f}"
-        )
-
-        print(
-            f"Arousal: {frame.arousal:.3f}"
-        )
-
-        print("Mutations:", frame.mutations)
-
-organism.wake()
-
-
-if dream:
-
-    Path("data/dreams").mkdir(
-        parents=True,
-        exist_ok=True
+    json.dump(
+        history,
+        file,
+        indent=2
     )
-
-    with open(
-        f"data/dreams/{dream.id}.json",
-        "w"
-    ) as file:
-
-        json.dump(
-            asdict(dream),
-            file,
-            indent=2,
-            default=str
-        )
